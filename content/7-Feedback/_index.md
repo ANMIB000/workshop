@@ -1,47 +1,31 @@
 ---
-title: "Sharing and Feedback"
+title: "Sharing & Feedback"
 date: 2024-01-01
 weight: 7
 chapter: false
 pre: " <b> 7. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy verbatim** for your report, including this warning.
-{{% /notice %}}
-
-> Here, you can freely share your personal opinions about your experience participating in the First Cloud AI Journey program. This will help the FCAJ team improve any shortcomings based on the following aspects:
-
 ### Overall Evaluation
 
 **1. Working Environment**  
-The working environment is very friendly and open. FCAJ members are always willing to help whenever I encounter difficulties, even outside working hours. The workspace is tidy and comfortable, helping me focus better. However, I think it would be nice to have more social gatherings or team bonding activities to strengthen relationships.
+The working environment is very friendly and open. FCAJ members are always willing to support whenever I face difficulties, even outside of working hours. The workspace is neat and comfortable, which helps me focus better.
 
 **2. Support from Mentor / Team Admin**  
-The mentor provides very detailed guidance, explains clearly when I don’t understand, and always encourages me to ask questions. The admin team supports administrative tasks, provides necessary documents, and creates favorable conditions for me to work effectively. I especially appreciate that the mentor allows me to try and solve problems myself instead of just giving the answer.
+The mentors are always ready to help when I encounter obstacles, while also encouraging me to research documents and find solutions on my own before giving advice. This has helped me develop a self-learning mindset and improve my problem-solving skills. Additionally, they provide great support in supplying materials and guiding me through the necessary procedures throughout the internship.
 
-**3. Relevance of Work to Academic Major**  
-The tasks I was assigned align well with the knowledge I learned at university, while also introducing me to new areas I had never encountered before. This allowed me to both strengthen my foundational knowledge and gain practical skills.
+**3. Alignment Between Work and Major**  
+The internship content aligns perfectly with my Information Technology major. The project allowed me to apply my knowledge of Backend programming, databases, and computer networks, while also gaining exposure to cloud computing technologies, CI/CD pipelines, and practical system design.
 
-**4. Learning & Skill Development Opportunities**  
-During the internship, I learned many new skills such as using project management tools, teamwork skills, and professional communication in a corporate environment. The mentor also shared valuable real-world experiences that helped me better plan my career path.
+**4. Opportunities for Learning & Skill Development**  
+During the internship, I had the opportunity to research and utilize various AWS services. Furthermore, I significantly improved my skills in reading English documentation, self-researching new technologies, and troubleshooting issues that arose during system deployment.
 
-**5. Company Culture & Team Spirit**  
-The company culture is very positive: everyone respects each other, works seriously but still keeps things enjoyable. When there are urgent projects, everyone works together and supports one another regardless of their position. This made me feel like a real part of the team, even as an intern.
+**5. Culture & Team Spirit**  
+Throughout the internship, I always felt the friendliness and professionalism of everyone in the company. The seniors and mentors are always willing to share their experiences and support me when I face challenges, creating a positive and comfortable working environment.
 
-**6. Internship Policies / Benefits**  
-The company provides an internship allowance and offers flexible working hours when needed. In addition, having the opportunity to join internal training sessions is a big plus.
+**6. Policies / Benefits for Interns**  
+The internship program is well-structured, providing ample practice resources and opportunities to access the AWS ecosystem. In addition, the knowledge-sharing sessions and guidance from mentors provide interns with a wealth of practical knowledge beyond the university curriculum.
 
----
-
-### Additional Questions
-- What did you find **most satisfying** during your internship?  
-- What do you think the company **should improve** for future interns?  
-- If recommending to a friend, would you **suggest they intern here**? Why or why not?  
-
----
-
-### Suggestions & Expectations
-- Do you have any suggestions to improve the internship experience?  
-- Would you like to continue this program in the future?  
-- Any other comments (free sharing):
+### Other Questions
+What are you **most satisfied with** during your internship?  
+- What I am most satisfied with is being able to directly build and deploy a complete Web Application system on the AWS platform. This process helped me gain a deeper understanding of system architecture, CI/CD pipelines, and how to operate an application in a Cloud environment.

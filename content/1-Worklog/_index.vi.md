@@ -6,35 +6,27 @@ chapter: false
 pre: " <b> 1. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
-**Trong trang này** bạn sẽ cần giới thiệu worklog của bạn **như thế nào**? Bạn hoàn thành chương trình trong vòng **bao nhiêu tuần**? Bạn **đã làm gì** trong các tuần đó?
-
-
-Thông thường và cũng là tiêu chuẩn, một worklog được thực hiện trong khoảng 3 tháng (trong suốt thời gian thực tập) với nội dung các tuần như sau:
 
 **Tuần 1:** [Làm quen với AWS và các dịch vụ cơ bản trong AWS](1.1-week1/)
 
-**Tuần 2:** [Làm công việc A...](1.2-week2/)
+**Tuần 2:** [Triển khai hạ tầng mạng AWS, máy chủ EC2 và Quản trị kết nối qua SSM](1.2-week2/)
 
-**Tuần 3:** [Làm công việc B...](1.3-week3/)
+**Tuần 3:** [Tích hợp ứng dụng EC2 với Amazon RDS và Cấu hình Security Group](1.3-week3/)
 
-**Tuần 4:** [Làm công việc C...](1.4-week4/)
+**Tuần 4:** [Thực hành AWS VM Import/Export, Tìm hiểu CI/CD và Thiết kế Cơ sở dữ liệu Dự án](1.4-week4/)
 
-**Tuần 5:** [Làm công việc D...](1.5-week5/)
+**Tuần 5:** [Tìm hiểu CI/CD và Triển khai lưu trữ, phân phối nội dung với Amazon S3 & CloudFront](1.5-week5/)
 
-**Tuần 6:** [Làm công việc E...](1.6-week6/)
+**Tuần 6:** [Triển khai GitHub Actions (CI/CD) và Tối ưu hóa, phát triển các thành phần Dự án](1.6-week6/)
 
-**Tuần 7:** [Làm công việc G...](1.7-week7/)
+**Tuần 7:** [Triển khai Công cụ Quản trị & Giám sát AWS (CLI, CloudWatch) và Phát triển Giao diện Dự án](1.7-week7/)
 
-**Tuần 8:** [Làm công việc H...](1.8-week8/)
+**Tuần 8:** [Triển khai Auto Scaling & Load Balancer, Nghiên cứu cơ chế Cache (Redis) và dịch vụ AWS CodeDeploy](1.8-week8/)
 
-**Tuần 9:** [Làm công việc I...](1.9-week9/)
+**Tuần 9:** [Nghiên cứu quy trình triển khai với AWS CodeDeploy và Tối ưu hiệu năng hệ thống bằng Amazon ElastiCache](1.9-week9/)
 
-**Tuần 10:** [Làm công việc L...](1.10-week10/)
+**Tuần 10:** [Triển khai Amazon ElastiCache Cluster, Kiểm thử hệ thống và Nghiên cứu tối ưu chi phí với Regional NAT Gateway](1.10-week10/)
 
-**Tuần 11:** [Làm công việc M...](1.11-week11/)
+**Tuần 11:** [Nghiên cứu chiến lược triển khai (Blue-Green), Tăng cường bảo mật với AWS WAF và viết blog](1.11-week11/)
 
-**Tuần 12:** [Làm công việc N...](1.12-week12/)
+**Tuần 12:** [Tổng hợp nội dung thực tập và Hoàn thành báo cáo thực tập cuối kỳ](1.12-week12/)
