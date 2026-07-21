@@ -7,12 +7,13 @@ chapter: false
 pre: " <b> 6. </b> "
 ---
 
-During my internship at **[Company/Organization Name]** from **[start date]** to **[end date]**, I had the opportunity to learn, develop my skills, and apply the knowledge I had acquired at university in a real working environment.  
-I participated in **[brief description of the project or main responsibilities]**, through which I improved my **[list of skills: programming, analysis, report writing, communication, etc.]**.  
+During my internship at Amazon Web Services Vietnam Company Limited from 04/17/2026 to 07/10/2026, I had the opportunity to learn, practice, and apply the knowledge I gained at school in a real working environment.
 
-In terms of work attitude, I always strived to complete assigned tasks responsibly, comply with the organization's regulations, and actively communicate with colleagues to improve work efficiency.
+I participated in building and deploying a Web Application system on AWS, while also exploring and using AWS services. Through this, I improved my knowledge of cloud computing, the CI/CD deployment process, as well as my skills in system design, problem-solving, self-learning, and teamwork.
 
-To provide an objective reflection of my internship experience, I would like to evaluate my performance based on the following criteria:
+In terms of working attitude, I always maintained a serious mindset, was proactive during task execution, complied with company regulations, and actively discussed with my mentor and team members to improve work efficiency.
+
+To objectively reflect my internship process, I would like to evaluate myself based on the criteria below:
 
 | No. | Criteria | Description | Good | Fair | Average |
 | --- | ----------------------------------- | ------------------------------------------------------------------------------------------------ | ---- | ---- | ------- |

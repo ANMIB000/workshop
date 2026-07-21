@@ -5,12 +5,13 @@ weight: 6
 chapter: false
 pre: " <b> 6. </b> "
 ---
-Trong suốt thời gian thực tập tại **[Tên công ty/tổ chức]** từ **[ngày bắt đầu]** đến **[ngày kết thúc]**, tôi đã có cơ hội học hỏi, rèn luyện và áp dụng kiến thức đã được trang bị tại trường vào môi trường làm việc thực tế.  
-Tôi đã tham gia **[mô tả ngắn gọn dự án hoặc công việc chính]**, qua đó cải thiện kỹ năng **[liệt kê kỹ năng: lập trình, phân tích, viết báo cáo, giao tiếp…]**.  
+Trong suốt thời gian thực tập tại Công ty TNHH Amazon Web Services Viet Nam từ 17/04/2026 đến 10/07/2026, em đã có cơ hội học hỏi, rèn luyện và áp dụng những kiến thức đã được trang bị tại trường vào môi trường làm việc thực tế.
 
-Về tác phong, tôi luôn cố gắng hoàn thành tốt nhiệm vụ, tuân thủ nội quy, và tích cực trao đổi với đồng nghiệp để nâng cao hiệu quả công việc.
+Em đã tham gia xây dựng và triển khai một hệ thống Web Application trên nền tảng AWS, đồng thời tìm hiểu và sử dụng các dịch vụ của AWS. Qua đó, em đã nâng cao kiến thức về điện toán đám mây, quy trình triển khai CI/CD, cũng như cải thiện các kỹ năng thiết kế hệ thống, giải quyết vấn đề, tự học và làm việc nhóm.
 
-Để phản ánh một cách khách quan quá trình thực tập, tôi xin tự đánh giá bản thân dựa trên các tiêu chí dưới đây:
+Về tác phong, em luôn giữ thái độ làm việc nghiêm túc, chủ động trong quá trình thực hiện nhiệm vụ, tuân thủ nội quy của công ty và tích cực trao đổi với mentor cũng như các thành viên trong nhóm để nâng cao hiệu quả công việc.
+
+Để phản ánh một cách khách quan quá trình thực tập, em xin tự đánh giá bản thân dựa trên các tiêu chí dưới đây:
 
 
 | STT | Tiêu chí                            | Mô tả                                                                                            | Tốt | Khá | Trung bình |
