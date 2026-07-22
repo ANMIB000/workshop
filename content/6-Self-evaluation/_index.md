@@ -7,7 +7,7 @@ chapter: false
 pre: " <b> 6. </b> "
 ---
 
-During my internship at Amazon Web Services Vietnam Company Limited from 04/17/2026 to 07/10/2026, I had the opportunity to learn, practice, and apply the knowledge I gained at school in a real working environment.
+During my internship at Amazon Web Services Vietnam Company Limited from 04/17/2026 to 07/30/2026, I had the opportunity to learn, practice, and apply the knowledge I gained at school in a real working environment.
 
 I participated in building and deploying a Web Application system on AWS, while also exploring and using AWS services. Through this, I improved my knowledge of cloud computing, the CI/CD deployment process, as well as my skills in system design, problem-solving, self-learning, and teamwork.
 

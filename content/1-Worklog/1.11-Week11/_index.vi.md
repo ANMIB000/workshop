@@ -16,7 +16,7 @@ pre: " <b> 1.11. </b> "
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| 6 | - Tìm hiểu cơ chế triển khai **In-Place Deployment** và **Blue-Green Deployment**.<br>- So sánh ưu điểm, nhược điểm và các trường hợp áp dụng của từng phương pháp triển khai. | 26/06/2026 | 26/06/2026 | https://docs.aws.amazon.com/codedeploy/latest/userguide/deployment-steps.html |
+| 6 | - Tìm hiểu cơ chế triển khai In-Place Deploymentvà Blue-Green Deployment.<br>- So sánh ưu điểm, nhược điểm và các trường hợp áp dụng của từng phương pháp triển khai. | 26/06/2026 | 26/06/2026 | https://docs.aws.amazon.com/codedeploy/latest/userguide/deployment-steps.html |
 | 2 | - Tìm hiểu lý thuyết về dịch vụ AWS WAF.<br>- Nghiên cứu các tính năng của AWS WAF và vai trò trong việc bảo vệ ứng dụng web. | 29/06/2026 | 29/06/2026 | https://docs.aws.amazon.com/waf/ |
 | 3 | - Tìm hiểu các quy tắc (Rules) và Web ACL trong AWS WAF.<br>- Nghiên cứu các phương pháp tăng cường bảo mật hệ thống bằng AWS WAF. | 30/06/2026 | 30/06/2026 | https://docs.aws.amazon.com/waf/ |
 | 4 | - Thảo luận cùng nhóm để xây dựng nội dung chia sẻ kiến thức về AWS.<br>- Phân công nội dung và chuẩn bị tài liệu cho bài viết. | 01/07/2026 | 01/07/2026 ||
@@ -24,7 +24,7 @@ pre: " <b> 1.11. </b> "
 
 ### Kết quả đạt được tuần 11:
 
-* Hiểu được cơ chế hoạt động của **In-Place Deployment** và **Blue-Green Deployment**, đồng thời nắm được các trường hợp áp dụng của từng phương pháp.
+* Hiểu được cơ chế hoạt động của In-Place Deployment và Blue-Green Deployment, đồng thời nắm được các trường hợp áp dụng của từng phương pháp.
 
 * Nắm được kiến thức cơ bản về AWS WAF và vai trò của dịch vụ trong việc tăng cường bảo mật ứng dụng web.
 

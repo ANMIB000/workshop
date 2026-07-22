@@ -27,5 +27,5 @@ Throughout the internship, I always felt the friendliness and professionalism of
 The internship program is well-structured, providing ample practice resources and opportunities to access the AWS ecosystem. In addition, the knowledge-sharing sessions and guidance from mentors provide interns with a wealth of practical knowledge beyond the university curriculum.
 
 ### Other Questions
-What are you **most satisfied with** during your internship?  
+What are you most satisfied with during your internship?  
 - What I am most satisfied with is being able to directly build and deploy a complete Web Application system on the AWS platform. This process helped me gain a deeper understanding of system architecture, CI/CD pipelines, and how to operate an application in a Cloud environment.

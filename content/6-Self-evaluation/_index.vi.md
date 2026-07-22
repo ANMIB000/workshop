@@ -5,7 +5,7 @@ weight: 6
 chapter: false
 pre: " <b> 6. </b> "
 ---
-Trong suốt thời gian thực tập tại Công ty TNHH Amazon Web Services Viet Nam từ 17/04/2026 đến 10/07/2026, em đã có cơ hội học hỏi, rèn luyện và áp dụng những kiến thức đã được trang bị tại trường vào môi trường làm việc thực tế.
+Trong suốt thời gian thực tập tại Công ty TNHH Amazon Web Services Viet Nam từ 17/04/2026 đến 30/07/2026, em đã có cơ hội học hỏi, rèn luyện và áp dụng những kiến thức đã được trang bị tại trường vào môi trường làm việc thực tế.
 
 Em đã tham gia xây dựng và triển khai một hệ thống Web Application trên nền tảng AWS, đồng thời tìm hiểu và sử dụng các dịch vụ của AWS. Qua đó, em đã nâng cao kiến thức về điện toán đám mây, quy trình triển khai CI/CD, cũng như cải thiện các kỹ năng thiết kế hệ thống, giải quyết vấn đề, tự học và làm việc nhóm.
 

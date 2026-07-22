@@ -27,6 +27,6 @@ pre: " <b> 1. </b> "
 
 **Tuần 10:** [Triển khai Amazon ElastiCache Cluster, Kiểm thử hệ thống và Nghiên cứu tối ưu chi phí với Regional NAT Gateway](1.10-week10/)
 
-**Tuần 11:** [Nghiên cứu chiến lược triển khai (Blue-Green), Tăng cường bảo mật với AWS WAF và viết blog](1.11-week11/)
+**Tuần 11:** [Tăng cường bảo mật với AWS WAF và viết blog](1.11-week11/)
 
 **Tuần 12:** [Tổng hợp nội dung thực tập và Hoàn thành báo cáo thực tập cuối kỳ](1.12-week12/)
